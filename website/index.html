@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="青禾集市——面向校园的二手闲置流转平台。让教材、数码、运动与生活好物在同学之间继续发光。">
+  <meta name="theme-color" content="#f7f4ec">
+  <title>青禾集市 · 让闲置在校园里继续发光</title>
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">青</span>
+        <span class="brand-text">
+          <strong>青禾集市</strong>
+          <span>QINGHE CAMPUS MARKET</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="主导航">
+        <a href="index.html" class="active" aria-current="page">首页</a>
+        <a href="market.html">逛集市</a>
+        <a href="about.html">关于青禾</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="切换主题"></button>
+        <button class="icon-btn" id="favBtn" type="button" aria-label="我的收藏">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21.2l7.8-7.7 1.1-1.1a5.5 5.5 0 0 0-.1-7.8z"/></svg>
+          <span class="badge-count" data-fav-count>0</span>
+        </button>
+        <a class="btn btn-primary" href="market.html?publish=1">
+          发布闲置
+          <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+        </a>
+        <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="打开菜单" aria-controls="mainNav" aria-expanded="false"></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <span class="eyebrow" data-reveal>校园闲置循环计划 · 2026</span>
+            <h1 class="hero-title" id="heroTitle" data-reveal style="--delay:.06s">
+              让闲置<br>
+              在校园里 <span class="hl">继续发光<svg viewBox="0 0 300 16" preserveAspectRatio="none" aria-hidden="true"><path d="M2 11C60 3 120 3 180 8s90 4 118 0" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></span>
+            </h1>
+            <p class="hero-lede" data-reveal style="--delay:.12s">
+              一本写完笔记的教材、一把用不上的键盘、一辆想换掉的山地车——
+              先别急着丢。在青禾，把闲置交给下一位同学，让物品的故事继续。
+            </p>
+
+            <form class="hero-search" action="market.html" method="get" role="search" data-reveal style="--delay:.18s">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+              <label for="heroSearch" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索校园闲置</label>
+              <input id="heroSearch" name="q" type="search" placeholder="搜一搜：教材、键盘、自行车…" autocomplete="off">
+              <button class="btn btn-primary" type="submit">开始淘 <span>好物</span></button>
+            </form>
+
+            <div class="quick-tags" data-reveal style="--delay:.24s">
+              <span>大家在找：</span>
+              <a href="market.html?q=教材">教材</a>
+              <a href="market.html?q=键盘">键盘</a>
+              <a href="market.html?q=自行车">自行车</a>
+              <a href="market.html?q=吉他">吉他</a>
+            </div>
+
+            <ul class="trust-row" data-reveal style="--delay:.3s">
+              <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="2.5"/></svg> 校内面交</li>
+              <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg> 学生认证</li>
+              <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> 零手续费</li>
+            </ul>
+          </div>
+
+          <div class="hero-collage" id="heroCollage" aria-hidden="true">
+            <div class="float-badge one"><span class="dot"></span> 本学期 327 位同学加入</div>
+            <div class="float-badge two"><span class="dot"></span> 平均 2.4 天完成流转</div>
+          </div>
+        </div>
+
+        <div class="stats-wrap" data-reveal>
+          <div class="stats-band">
+            <div class="stat">
+              <div class="stat-num" data-count="1286">0</div>
+              <div class="stat-label">件闲置完成流转</div>
+            </div>
+            <div class="stat">
+              <div class="stat-num" data-count="327">0</div>
+              <div class="stat-label">位在校同学参与</div>
+            </div>
+            <div class="stat">
+              <div class="stat-num" data-count="96" data-suffix="%">0%</div>
+              <div class="stat-label">面交满意度</div>
+            </div>
+            <div class="stat">
+              <div class="stat-num" data-count="4.2" data-decimals="1" data-suffix="t">0t</div>
+              <div class="stat-label">预估减少碳排放</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span class="marquee-item">让物品流动起来</span>
+        <span class="marquee-item">教材 · 数码 · 运动 · 生活</span>
+        <span class="marquee-item">同校面交更安心</span>
+        <span class="marquee-item">每件闲置都值得第二次</span>
+        <span class="marquee-item">让物品流动起来</span>
+        <span class="marquee-item">教材 · 数码 · 运动 · 生活</span>
+        <span class="marquee-item">同校面交更安心</span>
+        <span class="marquee-item">每件闲置都值得第二次</span>
+      </div>
+    </div>
+
+    <!-- Categories -->
+    <section class="section" aria-labelledby="catTitle">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <span class="eyebrow">按分类逛</span>
+            <h2 class="section-title" id="catTitle">从一本旧书，<br>到一辆单车</h2>
+            <p class="section-desc">按你需要的类别进入集市，每一件都来自同校同学的真实发布。</p>
+          </div>
+          <a class="section-link" href="market.html">查看全部闲置 <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="category-grid" id="categoryGrid"></div>
+      </div>
+    </section>
+
+    <!-- Featured -->
+    <section class="section section-soft" aria-labelledby="featureTitle">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <span class="eyebrow">本周精选</span>
+            <h2 class="section-title" id="featureTitle">被认真挑选过的闲置</h2>
+            <p class="section-desc">信息完整、成色透明、价格合理——编辑每周从新发布中挑出 6 件。</p>
+          </div>
+          <a class="section-link" href="market.html">进入集市 <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="item-grid" id="featuredGrid"></div>
+      </div>
+    </section>
+
+    <!-- Steps -->
+    <section class="section" aria-labelledby="stepTitle">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <span class="eyebrow">交易流程</span>
+            <h2 class="section-title" id="stepTitle">三步，把闲置交给<br>下一位同学</h2>
+          </div>
+          <p class="section-desc">没有复杂的手续，也不用寄快递。发布、沟通、面交，在校园里完成一次轻量的循环。</p>
+        </div>
+        <div class="steps">
+          <article class="step" data-reveal>
+            <div class="step-num">01</div>
+            <div class="step-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></div>
+            <h3>发布闲置</h3>
+            <p>拍一张清楚的照片，写清成色与价格。30 秒完成发布，系统自动归档到对应分类。</p>
+            <span class="pill">约 30 秒</span>
+          </article>
+          <article class="step" data-reveal style="--delay:.08s">
+            <div class="step-num">02</div>
+            <div class="step-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a4 4 0 0 1-4 4H8l-5 3V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4z"/><path d="M8 9h8M8 13h5"/></svg></div>
+            <h3>校内沟通</h3>
+            <p>通过站内联系方式沟通细节，确认成色、配件与面交时间，减少来回试探的成本。</p>
+            <span class="pill">平均 1 天</span>
+          </article>
+          <article class="step" data-reveal style="--delay:.16s">
+            <div class="step-num">03</div>
+            <div class="step-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div>
+            <h3>面交完成</h3>
+            <p>在图书馆、食堂或宿舍楼下当面验货，确认无误再付款。东西有了新主人，故事继续。</p>
+            <span class="pill">当面验货</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sustainability -->
+    <section class="section" aria-labelledby="sustainTitle">
+      <div class="container">
+        <div class="sustain" data-reveal>
+          <div>
+            <span class="eyebrow">校园可持续</span>
+            <h2 id="sustainTitle">每一次转手，<br>都是一次小小的环保。</h2>
+            <p>一件闲置被继续使用，就少一次生产、少一个包裹、少一份浪费。青禾集市想做的，不只是“省钱”，而是让物品在校园里被更久地使用。</p>
+            <a class="btn btn-light" href="market.html">去集市看看 <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+          <div class="sustain-visual">
+            <span class="sustain-ring"></span>
+            <span class="sustain-ring"></span>
+            <span class="sustain-ring"></span>
+            <span class="sustain-leaf"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 20 4 21 3c-1 1-2 5.5-3.1 11.2A7 7 0 0 1 11 20z"/><path d="M2 21c0-3 1.9-5.8 4.5-7.5"/></svg></span>
+            <div class="sustain-metric">
+              <strong>4.2<span>t</span></strong>
+              <small>本学期预估减少碳排放</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Safety -->
+    <section class="section section-soft" aria-labelledby="safetyTitle">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <span class="eyebrow">面交小贴士</span>
+            <h2 class="section-title" id="safetyTitle">面交之前，<br>记住这三件事</h2>
+          </div>
+          <p class="section-desc">二手交易的信任来自透明与谨慎。多花两分钟确认，就能少一次不愉快。</p>
+        </div>
+        <div class="safety-grid">
+          <article class="safety-card" data-reveal>
+            <span class="safety-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+            <div>
+              <h3>选在公共区域</h3>
+              <p>图书馆门口、食堂、宿舍楼下都可以。尽量结伴，避免单独前往陌生地点。</p>
+            </div>
+          </article>
+          <article class="safety-card" data-reveal style="--delay:.08s">
+            <span class="safety-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></span>
+            <div>
+              <h3>先验货再付款</h3>
+              <p>数码产品当面开机测试，书籍翻看缺页情况，运动器材检查结构，确认后再转账。</p>
+            </div>
+          </article>
+          <article class="safety-card" data-reveal style="--delay:.16s">
+            <span class="safety-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a4 4 0 0 1-4 4H8l-5 3V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4z"/><path d="M8 9h8M8 13h5"/></svg></span>
+            <div>
+              <h3>保留沟通记录</h3>
+              <p>价格、配件、瑕疵尽量在聊天中确认清楚。遇到可疑情况，及时终止交易。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html">
+            <span class="brand-mark">青</span>
+            <span class="brand-text"><strong>青禾集市</strong><span>QINGHE CAMPUS MARKET</span></span>
+          </a>
+          <p>一个只在校园里发生的二手集市。让闲置被看见、被使用、被珍惜。</p>
+          <div class="footer-note">本站为《软件工程专业导论》课程大作业，页面中的商品与联系方式均为演示数据，不构成真实交易。</div>
+        </div>
+        <div class="footer-col">
+          <h4>逛集市</h4>
+          <ul>
+            <li><a href="index.html">首页</a></li>
+            <li><a href="market.html">全部闲置</a></li>
+            <li><a href="market.html?publish=1">发布闲置</a></li>
+            <li><a href="market.html">我的收藏</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>关于项目</h4>
+          <ul>
+            <li><a href="about.html">关于青禾</a></li>
+            <li><a href="about.html#tech">技术说明</a></li>
+            <li><a href="about.html#timeline">项目过程</a></li>
+            <li><a href="about.html#faq">常见问题</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>课程信息</h4>
+          <ul>
+            <li><a href="about.html#team">软件工程专业导论</a></li>
+            <li><a href="about.html#team">2026 秋季学期</a></li>
+            <li><a href="about.html#team">课程大作业</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> 青禾集市 · 课程演示项目</span>
+        <span>Designed &amp; built by 密起源 · 软件工程</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="关于青禾集市：项目缘起、设计理念、技术选择、开发过程与常见问题。">
+  <meta name="theme-color" content="#f7f4ec">
+  <title>关于青禾 · 青禾集市</title>
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">青</span>
+        <span class="brand-text">
+          <strong>青禾集市</strong>
+          <span>QINGHE CAMPUS MARKET</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="主导航">
+        <a href="index.html">首页</a>
+        <a href="market.html">逛集市</a>
+        <a href="about.html" class="active" aria-current="page">关于青禾</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="切换主题"></button>
+        <button class="icon-btn" id="favBtn" type="button" aria-label="我的收藏">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21.2l7.8-7.7 1.1-1.1a5.5 5.5 0 0 0-.1-7.8z"/></svg>
+          <span class="badge-count" data-fav-count>0</span>
+        </button>
+        <a class="btn btn-primary" href="market.html?publish=1">
+          发布闲置
+          <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+        </a>
+        <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="打开菜单" aria-controls="mainNav" aria-expanded="false"></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="about-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="面包屑">
+          <a href="index.html">首页</a>
+          <span>/</span>
+          <span aria-current="page">关于青禾</span>
+        </nav>
+        <div class="about-grid">
+          <div>
+            <span class="eyebrow">关于青禾</span>
+            <h1 class="about-title">把一次课程作业，<br>做成一个真正能用的<br>校园产品。</h1>
+            <p class="about-lede">
+              青禾集市的起点，是宿舍楼下那些“扔了可惜、卖又麻烦”的闲置。
+              我们想验证一件事：不依赖复杂的技术栈，只用前端三件套，能不能做出一个
+              结构清楚、交互完整、可以真正部署上线的校园二手平台？
+            </p>
+            <div class="about-quote">
+              “让物品在校园里多停留一会儿，也让写代码这件事，第一次真正落到具体的人身上。”
+              <small>—— 项目设计说明</small>
+            </div>
+          </div>
+
+          <div class="about-collage" data-reveal>
+            <div class="about-tile tall">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 20 4 21 3c-1 1-2 5.5-3.1 11.2A7 7 0 0 1 11 20z"/><path d="M2 21c0-3 1.9-5.8 4.5-7.5"/></svg>
+              <div>
+                <strong>4.2<span style="font-size:18px">t</span></strong>
+                <span>本学期预估减少的碳排放</span>
+              </div>
+            </div>
+            <div class="about-tile tint">
+              <strong>1286</strong>
+              <span>件闲置完成流转</span>
+            </div>
+            <div class="about-tile">
+              <strong>327</strong>
+              <span>位同学参与其中</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="valueTitle">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <span class="eyebrow">设计理念</span>
+            <h2 class="section-title" id="valueTitle">克制、真实、<br>可维护</h2>
+          </div>
+          <p class="section-desc">不做“看起来很强”的功能堆砌，只把每一个真实需求做完整。</p>
+        </div>
+        <div class="values-grid">
+          <article class="value-card" data-reveal>
+            <span class="value-num">01 / REAL</span>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            <h3>真实场景</h3>
+            <p>从校园闲置的真实流转过程出发：发布、筛选、收藏、沟通、面交。每个功能都能对应到一个具体动作。</p>
+          </article>
+          <article class="value-card" data-reveal style="--delay:.08s">
+            <span class="value-num">02 / CLEAN</span>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15z"/></svg>
+            <h3>克制的设计</h3>
+            <p>米白、墨绿与陶土橙构成的暖色系统，搭配衬线标题与大量留白。让商品成为页面主角，而不是装饰。</p>
+          </article>
+          <article class="value-card" data-reveal style="--delay:.16s">
+            <span class="value-num">03 / SOLID</span>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 8l-9-5-9 5 9 5 9-5z"/><path d="M3 8v8l9 5 9-5V8M12 13v8"/></svg>
+            <h3>可维护的代码</h3>
+            <p>数据、公共交互与页面逻辑分层；统一的 CSS 变量与组件类；不引入框架，保持零构建依赖与清晰的阅读路径。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="timeline" aria-labelledby="timelineTitle">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <span class="eyebrow">项目过程</span>
+            <h2 class="section-title" id="timelineTitle">从一张草图，<br>到可以访问的网址</h2>
+          </div>
+          <p class="section-desc">课程学习与项目迭代同步进行，所有过程资料与代码均保存在本地并纳入版本管理。</p>
+        </div>
+        <div class="timeline">
+          <div class="tl-item done" data-reveal>
+            <span class="tl-dot">01</span>
+            <div class="tl-date">第 1 – 3 周</div>
+            <h3>需求调研与问题定义</h3>
+            <p>观察校园二手交易的真实流程，访谈同班同学，整理出“信息不透明、沟通成本高、面交不安全”三个核心痛点。</p>
+          </div>
+          <div class="tl-item done" data-reveal>
+            <span class="tl-dot">02</span>
+            <div class="tl-date">第 4 – 6 周</div>
+            <h3>信息架构与低保真原型</h3>
+            <p>确定首页、集市页、关于页三页结构；用纸笔与灰度线框梳理分类、筛选、详情与发布四条主要路径。</p>
+          </div>
+          <div class="tl-item done" data-reveal>
+            <span class="tl-dot">03</span>
+            <div class="tl-date">第 7 – 9 周</div>
+            <h3>视觉系统与组件设计</h3>
+            <p>建立颜色、字体、圆角、阴影与间距变量；完成商品卡、筛选器、弹窗、抽屉等核心组件的统一设计。</p>
+          </div>
+          <div class="tl-item done" data-reveal>
+            <span class="tl-dot">04</span>
+            <div class="tl-date">第 10 – 12 周</div>
+            <h3>前端开发与交互实现</h3>
+            <p>使用语义化 HTML、CSS Grid/Flex 与原生 JavaScript 完成三页开发，接入 localStorage 实现收藏与发布的数据闭环。</p>
+          </div>
+          <div class="tl-item done" data-reveal>
+            <span class="tl-dot">05</span>
+            <div class="tl-date">第 13 – 15 周</div>
+            <h3>测试、优化与云端部署</h3>
+            <p>完成多浏览器与移动端适配检查，修复键盘操作、对比度与空状态问题；通过 GitHub Pages 部署上线并准备答辩材料。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="tech" aria-labelledby="techTitle">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <span class="eyebrow">技术说明</span>
+            <h2 class="section-title" id="techTitle">只用前端三件套，<br>把复杂度留给自己</h2>
+          </div>
+          <p class="section-desc">没有框架、没有构建工具、没有后端。所有功能都在浏览器里完成，也意味着任何人都可以打开源码阅读。</p>
+        </div>
+        <div class="values-grid">
+          <article class="value-card" data-reveal>
+            <span class="value-num">HTML5</span>
+            <h3>语义化结构</h3>
+            <p>使用 header、nav、main、section、article、aside、footer 组织页面；每个表单字段都有 label，图片与装饰性图标提供替代文本或 aria-hidden。</p>
+          </article>
+          <article class="value-card" data-reveal style="--delay:.08s">
+            <span class="value-num">CSS3</span>
+            <h3>设计系统与响应式</h3>
+            <p>自定义属性统一管理主题；Grid 与 Flex 完成布局；媒体查询覆盖 1060 / 900 / 640 三档断点；支持深色模式与 reduced-motion。</p>
+          </article>
+          <article class="value-card" data-reveal style="--delay:.16s">
+            <span class="value-num">JavaScript</span>
+            <h3>状态与数据闭环</h3>
+            <p>ES6+ 语法、事件委托、IntersectionObserver、localStorage 持久化；商品数据与 UI 渲染分离，筛选、收藏、发布共享同一份状态。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="team" aria-labelledby="teamTitle">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <span class="eyebrow">关于作者</span>
+            <h2 class="section-title" id="teamTitle">一个人，<br>也是一支完整的团队</h2>
+          </div>
+          <p class="section-desc">从需求、设计、开发到文档与部署，独立完成课程大作业的全部环节。</p>
+        </div>
+        <div class="team-card" data-reveal>
+          <div class="team-person">
+            <span class="team-avatar">密</span>
+            <div>
+              <h3>密起源</h3>
+              <div class="team-role">设计 / 开发 / 文档</div>
+              <p>
+                软件工程专业 2026 级学生。负责本项目的需求调研、信息架构、视觉设计、
+                前端开发、测试与云端部署，以及实验报告与答辩材料的整理。
+                喜欢把复杂问题拆成可执行的小步骤，也喜欢把界面做得干净一点。
+              </p>
+            </div>
+          </div>
+          <div class="team-facts">
+            <div class="team-fact"><span>课程</span><strong>软件工程专业导论</strong></div>
+            <div class="team-fact"><span>班级</span><strong>软件工程 2601B</strong></div>
+            <div class="team-fact"><span>学号</span><strong>2026250361037</strong></div>
+            <div class="team-fact"><span>完成时间</span><strong>2026 年 12 月</strong></div>
+            <div class="team-fact"><span>项目类型</span><strong>静态前端 / 云端部署</strong></div>
+            <div class="team-fact"><span>代码规模</span><strong>约 4,100 行</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq" aria-labelledby="faqTitle">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <span class="eyebrow">常见问题</span>
+            <h2 class="section-title" id="faqTitle">你可能想问的</h2>
+          </div>
+          <p class="section-desc">关于项目边界、数据存储与后续计划的一些说明。</p>
+        </div>
+        <div class="faq">
+          <div class="faq-item" data-reveal>
+            <button class="faq-q" type="button" aria-expanded="false">
+              青禾集市是真实的交易平台吗？
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <div class="faq-a"><p>不是。它是《软件工程专业导论》的课程大作业，商品、卖家与联系方式均为演示数据，页面也不提供支付功能。请勿在站内进行真实交易。</p></div>
+          </div>
+          <div class="faq-item" data-reveal>
+            <button class="faq-q" type="button" aria-expanded="false">
+              我发布的信息保存在哪里？
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <div class="faq-a"><p>保存在当前浏览器的 localStorage 中，不会上传到服务器。因此换一台设备或换一个浏览器就看不到；清除浏览器数据后也会丢失。这是本课程阶段“无后端”的取舍。</p></div>
+          </div>
+          <div class="faq-item" data-reveal>
+            <button class="faq-q" type="button" aria-expanded="false">
+              为什么没有登录、支付和图片上传？
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <div class="faq-a"><p>这些功能需要后端、数据库、对象存储与身份认证，超出了本课程“前端网页 + 云端部署”的范围。项目在需求分析阶段主动划定了边界，把有限时间投入到可完整交付的核心链路上。</p></div>
+          </div>
+          <div class="faq-item" data-reveal>
+            <button class="faq-q" type="button" aria-expanded="false">
+              收藏会丢失吗？
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <div class="faq-a"><p>收藏与发布使用同一套本地存储机制，正常浏览模式下会一直保留；无痕/隐私模式或清理站点数据后会重置。后续接入账号体系后，可以迁移到云端同步。</p></div>
+          </div>
+          <div class="faq-item" data-reveal>
+            <button class="faq-q" type="button" aria-expanded="false">
+              网页是如何部署到云端的？
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <div class="faq-a"><p>项目是纯静态站点，没有构建步骤。将 website 目录推送到 GitHub 仓库，在 Settings → Pages 中选择分支与根目录即可获得公开链接；也可以用 Vercel 或 Netlify 拖拽部署。</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" aria-labelledby="contactTitle">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info" data-reveal>
+            <span class="eyebrow">留言</span>
+            <h3 id="contactTitle">对青禾有想法？<br>写几句话给我。</h3>
+            <p>无论是功能建议、设计意见，还是发现了某个小 bug，都欢迎留言。留言同样只保存在当前浏览器，用于演示表单校验与本地存储。</p>
+            <ul class="contact-list">
+              <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg> 课程：软件工程专业导论</li>
+              <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg> 答辩人：密起源 · 2026250361037</li>
+              <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg> <a href="https://github.com/sifenzhiliu46/qinghe-market" target="_blank" rel="noopener">源码：github.com/sifenzhiliu46/qinghe-market</a></li>
+            </ul>
+          </div>
+
+          <form class="contact-form" id="contactForm" novalidate data-reveal>
+            <div class="form-grid">
+              <div class="field">
+                <label for="contactName">怎么称呼你？<span class="req">*</span></label>
+                <input id="contactName" name="name" type="text" maxlength="20" placeholder="姓名或昵称">
+                <span class="error"></span>
+              </div>
+              <div class="field">
+                <label for="contactWay">联系方式<span class="req">*</span></label>
+                <input id="contactWay" name="contact" type="text" maxlength="40" placeholder="邮箱 / 微信">
+                <span class="error"></span>
+              </div>
+              <div class="field full">
+                <label for="contactMessage">想说的话<span class="req">*</span></label>
+                <textarea id="contactMessage" name="message" maxlength="160" placeholder="例如：希望增加按宿舍楼筛选，或者增加图片上传功能。"></textarea>
+                <span class="hint"><span>至少 6 个字</span><span id="messageCount">0 / 160</span></span>
+                <span class="error"></span>
+              </div>
+            </div>
+            <button class="btn btn-primary btn-block" type="submit">
+              发送留言
+              <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html">
+            <span class="brand-mark">青</span>
+            <span class="brand-text"><strong>青禾集市</strong><span>QINGHE CAMPUS MARKET</span></span>
+          </a>
+          <p>一个只在校园里发生的二手集市。让闲置被看见、被使用、被珍惜。</p>
+          <div class="footer-note">本站为《软件工程专业导论》课程大作业，页面中的商品与联系方式均为演示数据，不构成真实交易。</div>
+        </div>
+        <div class="footer-col">
+          <h4>逛集市</h4>
+          <ul>
+            <li><a href="index.html">首页</a></li>
+            <li><a href="market.html">全部闲置</a></li>
+            <li><a href="market.html?publish=1">发布闲置</a></li>
+            <li><a href="market.html">我的收藏</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>关于项目</h4>
+          <ul>
+            <li><a href="about.html">关于青禾</a></li>
+            <li><a href="about.html#tech">技术说明</a></li>
+            <li><a href="about.html#timeline">项目过程</a></li>
+            <li><a href="about.html#faq">常见问题</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>课程信息</h4>
+          <ul>
+            <li><a href="about.html#team">软件工程专业导论</a></li>
+            <li><a href="about.html#team">2026 秋季学期</a></li>
+            <li><a href="about.html#team">课程大作业</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> 青禾集市 · 课程演示项目</span>
+        <span>Designed &amp; built by 密起源 · 软件工程</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/about.js" defer></script>
+</body>
+</html>

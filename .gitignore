@@ -1,0 +1,14 @@
+node_modules/
+server.log
+preview.log
+
+# 本地课程材料（不随公开仓库发布）
+deliverables/
+screenshots/
+scripts/
+package.json
+package-lock.json
+netlify.toml
+
+.DS_Store
+Thumbs.db
